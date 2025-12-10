@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cleaned Code</title>
+</head>
+<body>
+    <header id="headerr">
+        <h1>this is my haeder :P</h1>
+    </header>
+    
+    <section id="sectionn">
+        <p>my scetion</p>
+        <h2>Sum Calculator</h2>
+        
+        <input type="number" id="firstNum" placeholder="Enter first number">
+        <input type="number" id="secondNum" placeholder="Enter second number">
+        <button onclick="
+            let numA = parseFloat(document.getElementById('firstNum').value) || 0;
+            let numB = parseFloat(document.getElementById('secondNum').value) || 0;
+            let total = numA + numB;
+            document.getElementById('sumResult').innerHTML = 
+            'The sum of ' + numA + ' and ' + numB + ' is ' + total + '.';">
+            Get Sum
+        </button
+    </section>
+
+    <footer id="footerr">
+        <p>fooret</p>
+    </footer>
+
+    <button onclick="highlightHeader()">Highlight Header?</button>
+    <button onclick="highlightFooter()">Highlight Footer?</button>
+    <button onclick="clearAllHighlights()">Clear All?</button>
+
+</body>
+</html>
